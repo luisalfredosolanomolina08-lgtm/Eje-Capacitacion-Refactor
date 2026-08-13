@@ -16,3 +16,12 @@ realizados durante la capacitacion.
 Aplicar diferentes tecnicas de refactorizacion para mejorar
 la estructura, legibilidad y mantenibilidad del codigo sin
 modificar su comportamiento.
+
+## Estructura
+
+Cada ejercicio contiene una version inicial del codigo,
+la version refactorizada y una explicacion de la tecnica
+utilizada.
+
+Los ejercicios fueron desarrollados en JavaScript y pueden
+ejecutarse utilizando Node.js.
