@@ -25,3 +25,12 @@ utilizada.
 
 Los ejercicios fueron desarrollados en JavaScript y pueden
 ejecutarse utilizando Node.js.
+
+## Ejecucion
+
+Para ejecutar cualquiera de los ejercicios se puede utilizar
+Node.js desde la terminal.
+
+Ejemplo:
+
+node Refactor/substitute-algorithm.js
